@@ -1,6 +1,23 @@
-Quick notes:
+### Quick notes:
+
 * additional stimulus methods: computer controlled electroacupuncture, computer controlled TENS/EMS, software synths (VST doesn't seem to support setting of the parameters)
 * do spectral analysis of signals (FFT) - resonanz-engine has initial code
+* source of pictures: http://healingphotoart.org/
+
+### MaxImpact
+
+Maximization of impact caused by stimulus (neuromarketing) probably makes sense (preprocessing step for Resonanz objects). You cause slight modifications to pictures, words and sounds in order to maximize the effect. You then only use maximum response stimulus objects within Resonanz.
+
+* pictures: **FIR FFT filtering (parameterized gabor, GA-selected/found FIR for the image that causes the largest response)**, color histogram modifications (parameterized) etc.
+* sounds: EQ filtering (parameterized, GA-selected/found EQs for the sound)
+* words: choose font, mispelling, adding or deleting of extra letters, color of letters, uppercasing or lowercasing the letters etc.
+* sentences: you need NPL and replace words with synonyms or restructure the sentence without changing the meaning. Adding of extra words that do not cause major changes in meaning etc.
+
+So the program cycles through the variations of a single target object and finds the modifications that maximizes the response. In between pictures/objects are as neutral as possible (random noise, blank screen etc).
+
+For sounds and pictures you can directly store and use the maximum response object. For words you store also the new keyword and its font.
+
+TODO: do this later. I think this will only cause MINOR or MINIMUM changes to responses in 90% of the cases.
 
 ### FM Synthesis
 
