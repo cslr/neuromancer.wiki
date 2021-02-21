@@ -1,3 +1,5 @@
+The name of the software Neuromancer is reference to Gibson's famous book Neuromancer and inspired by psychiatry which don't want to heal or innovate treatments that are not harmful.
+
 ### Quick notes:
 
 * additional stimulus methods: computer controlled electroacupuncture, computer controlled TENS/EMS, software synths (VST doesn't seem to support setting of the parameters)
