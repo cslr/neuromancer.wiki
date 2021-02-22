@@ -1,6 +1,6 @@
 The name of the software Neuromancer is reference to Gibson's famous book Neuromancer and inspired by psychiatry which don't want to heal or innovate treatments that are not harmful.
 
-The software shows stimulation (pictures) and measures averaged changes to EEG. It then computes neural network machine learning model and uses it to choose stimulus which is more likely to cause wanted target EEG state (only power spectrum values as cheap customer EEGs have only few channnels). Anyway, this allows dynamic stimulation of nervous system based on its temporal state where in psychiatry manipulations are always static and don't change/respond quickly to the current state of the nervous system.
+The software shows stimulation (pictures) and measures averaged changes to EEG. It then computes neural network machine learning model and uses it to choose stimulus which is more likely to cause a wanted target EEG state (only power spectrum values as cheap customer EEGs have only few channnels). Anyway, this allows dynamic stimulation of nervous system based on its temporal state where in psychiatry manipulations are always static and don't change/respond quickly to the current state of the nervous system.
 
 In practice this rather straightforward simple implementation manages to choose pictures that are likely to push a nervous system to some simple target state but in practice the methods are not sophisticated enough to steer/skillfully manipulate a nervous system state. The actual effects to CNS are then very small.
 
