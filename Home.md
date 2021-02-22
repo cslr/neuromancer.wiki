@@ -4,6 +4,7 @@ The software shows stimulation (pictures) and measures averaged changes to EEG. 
 
 In practice this rather straightforward simple implementation manages to choose pictures that are likely to push a nervous system to some simple target state but in practice the methods are not sophisticated enough to steer/skillfully manipulate a nervous system state. The actual effects to CNS are then very small.
 
+Tomas Ukkonen, M. Sc.
 
 ## OLD NOTES (MISC IDEAS FROM 2016)
 
