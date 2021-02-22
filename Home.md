@@ -6,6 +6,13 @@ In practice this rather straightforward simple implementation manages to choose 
 
 Tomas Ukkonen, M. Sc.
 
+### Example video/picture stream
+
+Here is example of generated picture stream (pushes toward same state as an EEG response to music) which should cause relaxedness (https://youtu.be/oPFCxLSF6XI):
+
+[![Example of video](https://img.youtube.com/vi/oPFCxLSF6XI/0.jpg)](https://www.youtube.com/watch?v=oPFCxLSF6XI)
+
+
 ## OLD NOTES (MISC IDEAS FROM 2016)
 
 ### Quick notes:
