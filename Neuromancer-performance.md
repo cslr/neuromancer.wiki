@@ -29,6 +29,6 @@ The results show that errors are smaller with neural network selected pictures t
 > 
 > RANDOM: Program performance (average error): 0.1273.
 > 
-> Mean RANDOM: 0,12933 (N=3)
-> Mean TARGET: 0,11316 (N=5)
+> Mean RANDOM: 0,13 (N=3)
+> Mean TARGET: 0,11 (N=5)
 
