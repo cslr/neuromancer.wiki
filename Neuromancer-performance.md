@@ -1,4 +1,4 @@
-Here are numbers that show that Neuromancer software functions correctly. The EEG device used was Interaxon Muse and muse-io.exe to send data using OSC protocol. (museio.exe --osc.udp://localhost:4545)
+Here are numbers that show that Neuromancer software functions correctly. The EEG device used was Interaxon Muse and muse-io.exe was used to send data using OSC protocol. (museio.exe --osc.udp://localhost:4545)
 
 First, I downloaded Airstream's Electra song from youtube and measured how to affects to EEG values.
 
