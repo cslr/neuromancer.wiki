@@ -1,6 +1,6 @@
 Here are numbers that show that Neuromancer software functions correctly. The EEG device used was Interaxon Muse and muse-io.exe was used to send data using OSC protocol. (`muse-io.exe --osc.udp://localhost:4545`)
 
-First, I downloaded Airstream's Electra song from youtube and measured how to affects to EEG values. The song should have very relaxing effect as shown in tests by a group of scientists.
+First, I downloaded Airstream's Electra song from youtube and measured how it affects to EEG values. The song should have very relaxing effect as shown in tests by a group of scientists.
 
 Then I measured how aprox 50 pictures of nature and city scenes change EEG values. (> 200 measurements per picture) and learnt (optimize) how each picture changes EEG.
 
