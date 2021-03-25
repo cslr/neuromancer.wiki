@@ -2,7 +2,7 @@ Here are numbers that show that Neuromancer software functions correctly. The EE
 
 First, I downloaded Airstream's Electra song from youtube and measured how it affects to EEG values. The song was very relaxing in tests by a group of scientists.
 
-Then I measured how aprox 50 pictures of nature and city scenes change EEG values. (> 200 measurements per picture) and learnt (optimize) how each picture changes EEG.
+Then I measured how approx 50 pictures of nature and city scenes change EEG values. (> 200 measurements per picture) and learnt (optimize) how each picture changes EEG.
 
 Finally, I executed program which showed pictures to reach the measured target EEG state (deepen effect of the song) and compared results to randomly chosen pictures.
 
