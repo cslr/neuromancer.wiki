@@ -8,7 +8,7 @@ Finally, I executed program which showed pictures to reach the measured target E
 
 ## Results
 
-`48 entries (100% has a model). samples(avg): 249.44, samples(min): 206
+> 48 entries (100% has a model). samples(avg): 249.44, samples(min): 206
 Average model (per element) error: 0.064712
 
 TARGET: Program performance (average error): 0.1269. (0.25*stdev)
@@ -28,5 +28,5 @@ TARGET3: Program performance (average error): 0.1085. (1.0*stdev)
 RANDOM: Program performance (average error): 0.1273.
 
 Mean RANDOM: 0,12933 (N=3)
-Mean TARGET: 0,11316 (N=5)`
+Mean TARGET: 0,11316 (N=5)
 
