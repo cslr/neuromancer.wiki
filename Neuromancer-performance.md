@@ -32,3 +32,4 @@ The results show that errors are smaller with neural network selected pictures t
 > Mean RANDOM: 0,13 (N=3)
 > Mean TARGET: 0,11 (N=5)
 
+Errors are aproximately 18% smaller when pictures are selected using the AI code than when random pictures are chosen.
