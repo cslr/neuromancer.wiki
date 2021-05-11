@@ -32,4 +32,4 @@ The results show that errors are smaller with neural network selected pictures t
 > Mean RANDOM: 0,13 (N=3)
 > Mean TARGET: 0,11 (N=5)
 
-Errors are approximately **18%** smaller when pictures are selected using the AI code than when random pictures are chosen.
+Errors are approximately **18%** smaller when pictures are selected using the AI code than when random pictures are chosen. This means by showing pictures EEG is **18%** closer to target EEG than when pictures are not shown.
