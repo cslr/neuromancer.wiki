@@ -4,6 +4,8 @@ The software shows stimulation (pictures) and measures averaged changes to EEG. 
 
 In practice this rather straightforward simple implementation manages to choose pictures that are likely to push a nervous system to some simple target state but in practice the methods are not sophisticated enough to steer/skillfully manipulate a nervous system state. The actual effects to CNS are then very small (18% change in EEG values).
 
+Current version of software is here: https://github.com/cslr/neuromancer/releases/tag/v0.52a
+
 Tomas Ukkonen, M. Sc.
 
 ### Example video/picture stream
