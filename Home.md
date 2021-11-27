@@ -10,7 +10,7 @@ Tomas Ukkonen
 
 ### Example video/picture stream
 
-Here are examples of generated picture streams (nudges my brain toward same state as an EEG response to music) which should cause relaxedness (https://youtu.be/oPFCxLSF6XI and https://youtu.be/xSnEEur2t4o):
+Here are examples of generated picture streams (adapted to my brain and nudges the brain toward same state as an EEG response to music) which should cause relaxedness (https://youtu.be/oPFCxLSF6XI and https://youtu.be/xSnEEur2t4o):
 
 [![Example 1 video](https://img.youtube.com/vi/oPFCxLSF6XI/0.jpg)](https://www.youtube.com/watch?v=oPFCxLSF6XI)
 
