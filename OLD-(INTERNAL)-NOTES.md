@@ -2,7 +2,7 @@
 
 ### Quick notes:
 
-* additional stimulus methods: computer controlled electroacupuncture, computer controlled TENS/EMS, software synths (VST doesn't seem to support setting of the parameters)
+* additional stimulus methods: computer controlled electroacupuncture, computer controlled TENS/EMS, software synths (VST doesn't seem to support reading of the parameters)
 * do spectral analysis of signals (FFT) - resonanz-engine has initial code
 * source of pictures: http://healingphotoart.org/
 
